@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f7faf7;
+  color: #17231c;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+}
+
+.header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #287c5b;
+  color: white;
+}
+
+.login-link {
+  padding: 10px 16px;
+  border: 1px solid #dce5dd;
+  border-radius: 10px;
+  background: white;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 100px 0 70px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: #e8f4eb;
+  color: #287c5b;
+  font-size: 13px;
+}
+
+h1 {
+  margin: 24px 0 18px;
+  font-size: clamp(44px, 9vw, 78px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+h1 span {
+  color: #287c5b;
+}
+
+.description {
+  color: #66736b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 15px 20px;
+  display: inline-flex;
+  gap: 12px;
+  border-radius: 12px;
+  background: #287c5b;
+  color: white;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #20694c;
+}
+
+.example-card {
+  width: min(340px, 100%);
+  margin: 55px auto 0;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e4ebe5;
+  border-radius: 16px;
+  background: white;
+  text-align: left;
+  box-shadow: 0 12px 35px #17231c12;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e8f4eb;
+  color: #287c5b;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.example-card p {
+  margin: 5px 0 0;
+  color: #758078;
+  font-size: 13px;
+}
+
+footer {
+  padding: 24px 0;
+  border-top: 1px solid #e4ebe5;
+  color: #758078;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: auto;
+    padding: 75px 0 60px;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+
+  .description br {
+    display: none;
+  }
+}
